@@ -4,9 +4,8 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-    <link rel="stylesheet" href="assets/style/main.css" v="1.1" />
     <link rel="stylesheet" href="assets/style/bootstrap.min.css" />
-    <link rel="stylesheet" href="" />
+    <link rel="stylesheet" href="assets/style/main.css?v=1.5" />
     <link
       rel="icon"
       type="image/x-icon"
@@ -17,44 +16,45 @@
 
     <title>Amr Shousha</title>
   </head>
-  <header>
-    <nav id="bigger-nav" class="navbar-expand-md">
-      <!-- Hamburger button -->
-      <button
-        class="navbar-toggler"
-        type="button"
-        data-bs-toggle="collapse"
-        data-bs-target="#navMenu"
-        aria-controls="navMenu"
-        aria-expanded="false"
-        aria-label="Toggle navigation"
-      >
-        ☰
-      </button>
-
-      <!-- Collapsible menu -->
-      <div class="collapse navbar-collapse" id="navMenu">
-        <ul class="navbar-nav d-flex flex-column">
-          <li class="nav-item">
-            <a class="nav-link" href="#" id="homeBtn">Home</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="#" id="infoBtn">About me</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="#Projects">My work</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="#" id="contactBtn">Contact</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="#" id="skillsBtn">Skills</a>
-          </li>
-        </ul>
-      </div>
-    </nav>
-  </header>
   <body>
+    <header>
+      <nav id="bigger-nav" class="navbar-expand-md">
+        <!-- Hamburger button -->
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navMenu"
+          aria-controls="navMenu"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          ☰
+        </button>
+
+        <!-- Collapsible menu -->
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav d-flex flex-column">
+            <li class="nav-item">
+              <a class="nav-link" href="#" id="homeBtn">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#" id="infoBtn">About me</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#Projects">My work</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#" id="skillsBtn">Skills</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#" id="contactBtn">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
     <section class="hero-container d-flex flex-column justify-content-center">
       <div id="main-content-wraper">
         <div id="tsparticles"></div>
@@ -71,9 +71,9 @@
               I Build Fast, Easy-to-Manage Websites That Help Your Business Grow
             </p>
             <div class="btn-container">
-              <a href="#" id="contactSecondBtn" class="special-btn"
-                >Work with me</a
-              >
+              <a href="#" id="contactSecondBtn" class="special-btn">
+                Work with me
+              </a>
               <a href="#Projects">My work</a>
             </div>
           </div>
@@ -81,15 +81,18 @@
           <section id="info" class="smaller-container">
             <h2 class="section-title">About Me</h2>
             <p class="smaller-container-p">
-              Hey, I'm Amr—a Frontend Developer and Software Engineering grad. I
-              love building smooth, modern web apps, and turning creative ideas
-              into clean, responsive code. Always tinkering with new tech and
-              making things look and feel great.
+              Hey, I'm Amr—a Frontend Developer and Software Engineering
+              graduate. I build responsive React interfaces, Supabase-backed
+              apps, and clean marketing sites, with past client delivery
+              experience on web projects.
             </p>
             <div class="btn-container">
-              <a href="/assets/files/Software_Engineer_Amr_Shousha.pdf" download
-                >CV</a
+              <a
+                href="./assets/files/Software_Engineer_Amr_Shousha.pdf"
+                download
               >
+                CV
+              </a>
             </div>
           </section>
 
@@ -188,8 +191,8 @@
               <div class="icon-box">⚡</div>
               <h3>Blazing Fast Performance</h3>
               <p>
-                Built on modern <strong>Jamstack</strong> architecture to ensure
-                instant loading times, so you never lose potential customers.
+                Built with optimized assets and modern frontend architecture for
+                quick loading and smooth interactions.
               </p>
             </div>
           </div>
@@ -198,9 +201,9 @@
               <div class="icon-box">📝</div>
               <h3>Easy Content Management</h3>
               <p>
-                Integrated with a flexible <strong>CMS</strong> that lets you
-                update texts, images, and products easily without needing a
-                developer.
+                Structured around <strong>Supabase</strong> workflows or
+                headless <strong>CMS</strong> setups so content updates stay
+                straightforward.
               </p>
             </div>
           </div>
@@ -209,8 +212,9 @@
               <div class="icon-box">🗄️</div>
               <h3>Secure Data &amp; Systems</h3>
               <p>
-                Custom database setups powered by <strong>Supabase</strong> to
-                safely manage inquiries, bookings, and user data.
+                Authentication and database setups powered by
+                <strong>Supabase</strong> to manage accounts, inquiries, and
+                records.
               </p>
             </div>
           </div>
@@ -219,8 +223,8 @@
               <div class="icon-box">🤖</div>
               <h3>Smart AI Features</h3>
               <p>
-                Optional <strong>AI integration</strong> to automate customer
-                support, answer inquiries, and engage visitors 24/7.
+                Practical <strong>AI integrations</strong> for recommendations,
+                summarization, and assisted workflows.
               </p>
             </div>
           </div>
@@ -251,11 +255,12 @@
       </div>
 
       <div
-        class="projects-card-container projects-container d-flex flex-wrap justify-content-center"
+        class="projects-card-container d-flex flex-wrap justify-content-center gap-4"
       >
         <!-- Film Flow -->
         <div class="project-card-wraper">
           <a
+            class="project-card-link"
             href="https://film-flow.fun"
             target="_blank"
             rel="noopener noreferrer"
@@ -265,13 +270,16 @@
                 src="./assets/imgs/projects/filmflow (1).png"
                 alt="Film Flow preview"
               />
+              <span class="live-badge">Live ↗</span>
               <div class="card-content">
                 <h4>Film Flow — AI Movie &amp; Review Hub</h4>
-                <p class="project-role">React · Supabase · AI</p>
+                <p class="project-role">
+                  React · Supabase Auth &amp; DB · Multi-API &amp; AI
+                </p>
                 <p class="project-bio">
-                  Interactive discovery platform powered by AI agents for
-                  reviews and recommendations, paired with news/interview feeds
-                  and Supabase backend.
+                  Full interactive platform with authentication, live Supabase
+                  data, YouTube &amp; news feeds, and AI recommendations,
+                  summaries, and critiques.
                 </p>
                 <div class="logos text-center">
                   <img src="./assets/imgs/icons/react-1.svg" alt="React" />
@@ -292,6 +300,7 @@
         <!-- SliceLab -->
         <div class="project-card-wraper">
           <a
+            class="project-card-link"
             href="https://amr-shousha.github.io/SliceLab/"
             target="_blank"
             rel="noopener noreferrer"
@@ -301,13 +310,13 @@
                 src="./assets/imgs/projects/SliceLab.png"
                 alt="SliceLab preview"
               />
+              <span class="live-badge">Live ↗</span>
               <div class="card-content">
                 <h4>SliceLab — Online Pizza Ordering</h4>
                 <p class="project-role">React · Redux · React Router</p>
                 <p class="project-bio">
-                  Responsive ordering flow with structured state and route data
-                  handling for browsing menus, managing carts, and tracking
-                  orders.
+                  Clean, structured ordering UI demonstrating predictable state
+                  handling, cart updates, and route-driven flows.
                 </p>
                 <div class="logos text-center">
                   <img src="./assets/imgs/icons/react-1.svg" alt="React" />
@@ -320,6 +329,7 @@
         <!-- Nasah -->
         <div class="project-card-wraper">
           <a
+            class="project-card-link"
             href="https://amr-shousha.github.io/Nasah/"
             target="_blank"
             rel="noopener noreferrer"
@@ -329,12 +339,13 @@
                 src="./assets/imgs/projects/nasah.webp"
                 alt="Nasah preview"
               />
+              <span class="live-badge">Live ↗</span>
               <div class="card-content">
                 <h4>Nasah — Brand Landing Page</h4>
                 <p class="project-role">HTML · CSS · Bootstrap</p>
                 <p class="project-bio">
-                  Clean, responsive marketing landing page focused on layout
-                  clarity, typography, and fast visual presentation.
+                  Visual-first brand landing page focused on layout detail,
+                  typography hierarchy, and responsive presentation.
                 </p>
                 <div class="logos text-center">
                   <img src="./assets/imgs/icons/html-100.png" alt="HTML" />
@@ -354,11 +365,8 @@
         <span>©</span> Amr Shousha
       </small>
     </section>
-    <script
-      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
-      integrity="sha384-...replace-with-current-integrity..."
-      crossorigin="anonymous"
-    ></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
     <script src="assets/script.js"></script>
   </body>
 </html>

@@ -128,6 +128,7 @@ body {
           transform: translateY(3px);
         }
       }
+
       /* Smaller Container Inside Hero */
       .smaller-container {
         padding: 0 10% 0 0;
@@ -141,25 +142,23 @@ body {
         justify-content: flex-start;
         align-items: flex-start;
 
-        /* --- بداية التعديلات الحركية (Smooth Transitions) --- */
-        display: flex; /* نجعلها دائمًا flex */
+        /* Smooth Transitions */
+        display: flex;
         opacity: 0;
         visibility: hidden;
-        transform: translateY(12px); /* نزول خفيف للأسفل ليبدأ منه التأثير */
-        pointer-events: none; /* لمنع الضغط على الأزرار المخفية في الخلفية */
+        transform: translateY(12px);
+        pointer-events: none;
 
-        /* حركة ناعمة وسريعة جداً بأسلوب ease-out */
         transition:
           opacity 0.35s ease-out,
           transform 0.35s ease-out,
           visibility 0.35s ease-out;
 
-        /* الحالة النشطة عند إضافة الكلاس */
         &.show {
           opacity: 1;
           visibility: visible;
-          transform: translateY(0); /* يصعد لمكانه الطبيعي */
-          pointer-events: auto; /* تفعيل التفاعل والأزرار */
+          transform: translateY(0);
+          pointer-events: auto;
         }
 
         .btn-container {
@@ -258,6 +257,7 @@ body {
       }
     }
   }
+
   /* Business Value Section */
   .business-value-container {
     padding: 80px 70px;
@@ -312,7 +312,7 @@ body {
       }
     }
   }
-  /* Projects Section */
+
   /* Projects Section */
   .projects-container {
     overflow: hidden;
@@ -320,7 +320,7 @@ body {
     width: 100%;
 
     @media (max-width: 767.98px) {
-      padding: 10px 20px; /* تقليل البادنج في الموبايل عشان المساحة */
+      padding: 10px 20px;
     }
 
     #copyRight {
@@ -344,59 +344,133 @@ body {
       color: rgb(207, 207, 207);
     }
 
+    .project-card-link {
+      display: block;
+      width: 100%;
+      text-decoration: none;
+      color: rgb(207, 207, 207);
+
+      &:hover .project-card,
+      &:focus-visible .project-card {
+        border-color: #ffffff;
+        transform: translateY(-3px);
+        box-shadow: 0 10px 26px rgba(0, 0, 0, 0.35);
+      }
+
+      &:hover .live-badge,
+      &:focus-visible .live-badge {
+        border-color: #ffffff;
+        transform: translate(2px, -2px);
+      }
+    }
+
     .project-card-wraper {
       width: 100%;
-      margin-bottom: 30px; /* مسافة بين كل صف والتاني */
+      margin-bottom: 30px;
     }
 
     .project-card {
+      position: relative;
       display: flex;
       justify-content: space-between;
       align-items: center;
-      gap: 30px; /* مسافة مريحة بين الصورة والكلام */
+      gap: 24px;
       width: 100%;
-      min-height: 350px; /* تحويل من height ثابت لـ min-height عشان النص لما يزيد ما يضربش الهيد */
+      min-height: 350px;
       height: auto;
       padding: 24px;
       border: 1px solid rgb(207, 207, 207);
       background-color: #151515;
       transition: all 0.4s ease;
+
       &:hover {
         border-color: #7e7c7c;
       }
 
-      /* Responsive للموبايل والشاشات الصغار */
       @media (max-width: 767.98px) {
-        flex-direction: column; /* الصورة تنزل فوق والنص تحتها في الموبايل */
+        flex-direction: column;
         padding: 15px;
         height: auto;
-        gap: 20px;
+        gap: 16px;
       }
 
-      /* تنسيق محاذاة الصورة */
       img {
-        max-width: 45%; /* الصورة تاخد مساحة مناسبة وباقي المساحة للنص */
+        max-width: 45%;
         height: auto;
         object-fit: cover;
         border-radius: 4px;
 
         @media (max-width: 767.98px) {
-          max-width: 100%; /* على الموبايل تاخد العرض كامل */
+          max-width: 100%;
         }
       }
 
-      /* تنسيق النص والوصف */
+      .live-badge {
+        position: static;
+        flex: 0 0 auto;
+        align-self: center;
+        padding: 6px 14px;
+        font-size: 13px;
+        letter-spacing: 0.8px;
+        white-space: nowrap;
+        background-color: #0e0e0e;
+        border: 1px solid rgba(207, 207, 207, 0.7);
+        border-radius: 999px;
+        color: rgb(255, 253, 253);
+        transition:
+          transform 0.25s ease,
+          border-color 0.25s ease;
+
+        @media (max-width: 767.98px) {
+          align-self: center;
+        }
+      }
+
       .card-content {
-        flex: 1; /* ياخد باقي المساحة المتبقية من الـ Row */
+        flex: 1;
         margin: 0;
         display: flex;
         flex-direction: column;
-        justify-content: space-between;
+        justify-content: center;
+        gap: 10px;
         height: 100%;
         text-align: center;
-        .logos img {
-          max-width: 35px;
-          height: auto;
+
+        h4 {
+          font-size: 22px;
+          font-weight: 500;
+          letter-spacing: 0.6px;
+          color: rgb(255, 253, 253);
+          margin: 0;
+        }
+
+        .project-role {
+          font-size: 14px;
+          letter-spacing: 0.8px;
+          opacity: 0.82;
+          margin: 0;
+        }
+
+        .project-bio {
+          font-size: 16px;
+          line-height: 1.65;
+          font-weight: 300;
+          letter-spacing: 0.4px;
+          margin: 0;
+        }
+
+        .logos {
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          gap: 14px;
+          flex-wrap: wrap;
+          margin-top: 6px;
+
+          img {
+            max-width: 35px;
+            height: auto;
+          }
         }
       }
     }
