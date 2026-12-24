@@ -316,7 +316,7 @@ body {
   /* Projects Section */
   .projects-container {
     overflow: hidden;
-    padding: 10px 60px;
+    padding: 10px 40px;
     width: 100%;
 
     @media (max-width: 767.98px) {
@@ -374,7 +374,7 @@ body {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      gap: 24px;
+      gap: 20px;
       width: 100%;
       min-height: 350px;
       height: auto;
